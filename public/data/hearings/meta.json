@@ -1,17 +1,17 @@
 {
-  "syncedAt": "2026-11-28T22:32:33.246Z",
+  "syncedAt": "2026-11-29T10:32:02.866Z",
   "dateRange": {
     "start": "2026-11-29",
     "end": "2026-12-12"
   },
-  "totalHearings": 29785,
+  "totalHearings": 29789,
   "todayDate": "2026-11-29",
-  "todayCount": 0,
-  "trialCount": 10825,
-  "layJudgeCount": 87,
+  "todayCount": 2,
+  "trialCount": 10827,
+  "layJudgeCount": 88,
   "filterStats": {
-    "totalRaw": 38877,
-    "keptPublic": 29785,
+    "totalRaw": 38881,
+    "keptPublic": 29789,
     "filteredTotal": 9071,
     "byReason": {
       "juvenile": 6,
@@ -216,10 +216,10 @@
       "shortName": "新北地院",
       "level": "district",
       "region": "north",
-      "total": 3085,
+      "total": 3087,
       "today": 0,
-      "trialCount": 1090,
-      "layJudgeCount": 16
+      "trialCount": 1091,
+      "layJudgeCount": 17
     },
     {
       "crtid": "SLD",
@@ -238,9 +238,9 @@
       "shortName": "桃園地院",
       "level": "district",
       "region": "north",
-      "total": 2953,
+      "total": 2954,
       "today": 0,
-      "trialCount": 882,
+      "trialCount": 883,
       "layJudgeCount": 7
     },
     {
@@ -326,9 +326,9 @@
       "shortName": "臺南地院",
       "level": "district",
       "region": "south",
-      "total": 1453,
+      "total": 1452,
       "today": 0,
-      "trialCount": 844,
+      "trialCount": 843,
       "layJudgeCount": 7
     },
     {
@@ -381,9 +381,9 @@
       "shortName": "花蓮地院",
       "level": "district",
       "region": "east",
-      "total": 406,
-      "today": 0,
-      "trialCount": 110,
+      "total": 408,
+      "today": 2,
+      "trialCount": 111,
       "layJudgeCount": 1
     },
     {
@@ -443,16 +443,17 @@
     }
   ],
   "countsByDate": {
-    "2026-12-01": 3423,
-    "2026-12-08": 3461,
+    "2026-12-01": 3422,
+    "2026-12-08": 3462,
     "2026-12-11": 1878,
     "2026-12-04": 1794,
     "2026-12-07": 2092,
     "2026-12-03": 3119,
     "2026-11-30": 3866,
     "2026-12-02": 3458,
-    "2026-12-09": 3591,
-    "2026-12-10": 3103
+    "2026-12-09": 3593,
+    "2026-12-10": 3103,
+    "2026-11-29": 2
   },
   "failedRequests": []
 }
