@@ -1,25 +1,25 @@
 {
-  "syncedAt": "2026-11-29T22:32:48.696Z",
+  "syncedAt": "2026-11-30T10:31:51.353Z",
   "dateRange": {
     "start": "2026-11-30",
     "end": "2026-12-13"
   },
-  "totalHearings": 29790,
+  "totalHearings": 29995,
   "todayDate": "2026-11-30",
-  "todayCount": 3867,
-  "trialCount": 10830,
-  "layJudgeCount": 88,
+  "todayCount": 3928,
+  "trialCount": 10859,
+  "layJudgeCount": 91,
   "filterStats": {
-    "totalRaw": 38882,
-    "keptPublic": 29790,
-    "filteredTotal": 9071,
+    "totalRaw": 39101,
+    "keptPublic": 29995,
+    "filteredTotal": 9085,
     "byReason": {
       "juvenile": 6,
-      "family": 3043,
-      "mediation": 5307,
+      "family": 3041,
+      "mediation": 5318,
       "non_public_procedure": 42,
-      "non_public_room": 180,
-      "sensitive_case": 493
+      "non_public_room": 182,
+      "sensitive_case": 496
     }
   },
   "courts": [
@@ -40,9 +40,9 @@
       "shortName": "最高行政",
       "level": "supreme",
       "region": "north",
-      "total": 4,
+      "total": 3,
       "today": 0,
-      "trialCount": 4,
+      "trialCount": 3,
       "layJudgeCount": 0
     },
     {
@@ -62,10 +62,10 @@
       "shortName": "臺灣高院",
       "level": "high",
       "region": "north",
-      "total": 2555,
-      "today": 161,
+      "total": 2559,
+      "today": 162,
       "trialCount": 190,
-      "layJudgeCount": 11
+      "layJudgeCount": 10
     },
     {
       "crtid": "TCH",
@@ -73,9 +73,9 @@
       "shortName": "臺中高分院",
       "level": "high",
       "region": "central",
-      "total": 1157,
-      "today": 70,
-      "trialCount": 440,
+      "total": 1158,
+      "today": 68,
+      "trialCount": 438,
       "layJudgeCount": 3
     },
     {
@@ -84,9 +84,9 @@
       "shortName": "臺南高分院",
       "level": "high",
       "region": "south",
-      "total": 612,
+      "total": 610,
       "today": 77,
-      "trialCount": 222,
+      "trialCount": 221,
       "layJudgeCount": 1
     },
     {
@@ -96,7 +96,7 @@
       "level": "high",
       "region": "south",
       "total": 726,
-      "today": 72,
+      "today": 74,
       "trialCount": 234,
       "layJudgeCount": 4
     },
@@ -106,7 +106,7 @@
       "shortName": "花蓮高分院",
       "level": "high",
       "region": "east",
-      "total": 162,
+      "total": 163,
       "today": 44,
       "trialCount": 7,
       "layJudgeCount": 0
@@ -117,7 +117,7 @@
       "shortName": "金門高分院",
       "level": "high",
       "region": "islands",
-      "total": 16,
+      "total": 15,
       "today": 0,
       "trialCount": 3,
       "layJudgeCount": 0
@@ -139,7 +139,7 @@
       "shortName": "北高行地方庭",
       "level": "admin_ip",
       "region": "north",
-      "total": 245,
+      "total": 276,
       "today": 17,
       "trialCount": 101,
       "layJudgeCount": 0
@@ -172,7 +172,7 @@
       "shortName": "高高行高等庭",
       "level": "admin_ip",
       "region": "south",
-      "total": 80,
+      "total": 79,
       "today": 5,
       "trialCount": 15,
       "layJudgeCount": 0
@@ -183,7 +183,7 @@
       "shortName": "高高行地方庭",
       "level": "admin_ip",
       "region": "south",
-      "total": 139,
+      "total": 186,
       "today": 55,
       "trialCount": 74,
       "layJudgeCount": 0
@@ -194,8 +194,8 @@
       "shortName": "智財及商業法院",
       "level": "admin_ip",
       "region": "north",
-      "total": 89,
-      "today": 13,
+      "total": 88,
+      "today": 12,
       "trialCount": 27,
       "layJudgeCount": 0
     },
@@ -205,9 +205,9 @@
       "shortName": "臺北地院",
       "level": "district",
       "region": "north",
-      "total": 2854,
-      "today": 450,
-      "trialCount": 1466,
+      "total": 2868,
+      "today": 457,
+      "trialCount": 1471,
       "layJudgeCount": 5
     },
     {
@@ -216,10 +216,10 @@
       "shortName": "新北地院",
       "level": "district",
       "region": "north",
-      "total": 3087,
-      "today": 429,
+      "total": 3113,
+      "today": 440,
       "trialCount": 1091,
-      "layJudgeCount": 17
+      "layJudgeCount": 19
     },
     {
       "crtid": "SLD",
@@ -227,9 +227,9 @@
       "shortName": "士林地院",
       "level": "district",
       "region": "north",
-      "total": 1283,
-      "today": 236,
-      "trialCount": 533,
+      "total": 1293,
+      "today": 239,
+      "trialCount": 535,
       "layJudgeCount": 1
     },
     {
@@ -238,9 +238,9 @@
       "shortName": "桃園地院",
       "level": "district",
       "region": "north",
-      "total": 2955,
-      "today": 321,
-      "trialCount": 883,
+      "total": 2977,
+      "today": 332,
+      "trialCount": 897,
       "layJudgeCount": 7
     },
     {
@@ -249,10 +249,10 @@
       "shortName": "新竹地院",
       "level": "district",
       "region": "north",
-      "total": 1163,
-      "today": 136,
-      "trialCount": 484,
-      "layJudgeCount": 0
+      "total": 1173,
+      "today": 137,
+      "trialCount": 490,
+      "layJudgeCount": 1
     },
     {
       "crtid": "MLD",
@@ -260,9 +260,9 @@
       "shortName": "苗栗地院",
       "level": "district",
       "region": "central",
-      "total": 643,
-      "today": 37,
-      "trialCount": 306,
+      "total": 640,
+      "today": 36,
+      "trialCount": 305,
       "layJudgeCount": 1
     },
     {
@@ -271,8 +271,8 @@
       "shortName": "臺中地院",
       "level": "district",
       "region": "central",
-      "total": 2657,
-      "today": 312,
+      "total": 2664,
+      "today": 318,
       "trialCount": 1223,
       "layJudgeCount": 5
     },
@@ -293,9 +293,9 @@
       "shortName": "彰化地院",
       "level": "district",
       "region": "central",
-      "total": 1121,
-      "today": 193,
-      "trialCount": 461,
+      "total": 1128,
+      "today": 195,
+      "trialCount": 465,
       "layJudgeCount": 2
     },
     {
@@ -304,9 +304,9 @@
       "shortName": "雲林地院",
       "level": "district",
       "region": "central",
-      "total": 621,
-      "today": 97,
-      "trialCount": 210,
+      "total": 627,
+      "today": 98,
+      "trialCount": 211,
       "layJudgeCount": 2
     },
     {
@@ -316,8 +316,8 @@
       "level": "district",
       "region": "south",
       "total": 756,
-      "today": 121,
-      "trialCount": 357,
+      "today": 122,
+      "trialCount": 358,
       "layJudgeCount": 0
     },
     {
@@ -328,7 +328,7 @@
       "region": "south",
       "total": 1452,
       "today": 259,
-      "trialCount": 843,
+      "trialCount": 840,
       "layJudgeCount": 7
     },
     {
@@ -337,7 +337,7 @@
       "shortName": "高雄地院",
       "level": "district",
       "region": "south",
-      "total": 1427,
+      "total": 1428,
       "today": 260,
       "trialCount": 294,
       "layJudgeCount": 8
@@ -359,10 +359,10 @@
       "shortName": "屏東地院",
       "level": "district",
       "region": "south",
-      "total": 656,
-      "today": 59,
+      "total": 670,
+      "today": 68,
       "trialCount": 219,
-      "layJudgeCount": 0
+      "layJudgeCount": 1
     },
     {
       "crtid": "TTD",
@@ -370,9 +370,9 @@
       "shortName": "臺東地院",
       "level": "district",
       "region": "east",
-      "total": 193,
-      "today": 16,
-      "trialCount": 73,
+      "total": 195,
+      "today": 17,
+      "trialCount": 75,
       "layJudgeCount": 0
     },
     {
@@ -381,9 +381,9 @@
       "shortName": "花蓮地院",
       "level": "district",
       "region": "east",
-      "total": 406,
-      "today": 55,
-      "trialCount": 110,
+      "total": 409,
+      "today": 58,
+      "trialCount": 112,
       "layJudgeCount": 1
     },
     {
@@ -392,8 +392,8 @@
       "shortName": "宜蘭地院",
       "level": "district",
       "region": "east",
-      "total": 394,
-      "today": 64,
+      "total": 397,
+      "today": 65,
       "trialCount": 184,
       "layJudgeCount": 3
     },
@@ -403,9 +403,9 @@
       "shortName": "基隆地院",
       "level": "district",
       "region": "north",
-      "total": 539,
-      "today": 94,
-      "trialCount": 294,
+      "total": 545,
+      "today": 99,
+      "trialCount": 295,
       "layJudgeCount": 1
     },
     {
@@ -425,9 +425,9 @@
       "shortName": "金門地院",
       "level": "district",
       "region": "islands",
-      "total": 52,
+      "total": 51,
       "today": 8,
-      "trialCount": 30,
+      "trialCount": 29,
       "layJudgeCount": 2
     },
     {
@@ -443,16 +443,16 @@
     }
   ],
   "countsByDate": {
-    "2026-12-01": 3423,
-    "2026-12-08": 3462,
-    "2026-12-11": 1878,
-    "2026-12-04": 1794,
-    "2026-12-07": 2091,
-    "2026-12-03": 3120,
-    "2026-11-30": 3867,
-    "2026-12-02": 3457,
-    "2026-12-09": 3595,
-    "2026-12-10": 3103
+    "2026-12-01": 3502,
+    "2026-12-08": 3464,
+    "2026-12-11": 1897,
+    "2026-12-04": 1800,
+    "2026-12-07": 2099,
+    "2026-12-03": 3126,
+    "2026-11-30": 3928,
+    "2026-12-02": 3467,
+    "2026-12-09": 3604,
+    "2026-12-10": 3108
   },
   "failedRequests": []
 }
