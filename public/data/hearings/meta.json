@@ -1,24 +1,24 @@
 {
-  "syncedAt": "2026-12-05T10:31:54.665Z",
+  "syncedAt": "2026-12-05T22:32:29.962Z",
   "dateRange": {
-    "start": "2026-12-05",
-    "end": "2026-12-18"
+    "start": "2026-12-06",
+    "end": "2026-12-19"
   },
-  "totalHearings": 30136,
-  "todayDate": "2026-12-05",
-  "todayCount": 2,
-  "trialCount": 11335,
+  "totalHearings": 30139,
+  "todayDate": "2026-12-06",
+  "todayCount": 0,
+  "trialCount": 11334,
   "layJudgeCount": 110,
   "filterStats": {
-    "totalRaw": 39424,
-    "keptPublic": 30136,
-    "filteredTotal": 9263,
+    "totalRaw": 39418,
+    "keptPublic": 30139,
+    "filteredTotal": 9254,
     "byReason": {
       "juvenile": 5,
-      "family": 3107,
-      "mediation": 5397,
-      "non_public_procedure": 38,
-      "non_public_room": 187,
+      "family": 3102,
+      "mediation": 5398,
+      "non_public_procedure": 39,
+      "non_public_room": 181,
       "sensitive_case": 529
     }
   },
@@ -205,9 +205,9 @@
       "shortName": "臺北地院",
       "level": "district",
       "region": "north",
-      "total": 2913,
+      "total": 2912,
       "today": 0,
-      "trialCount": 1704,
+      "trialCount": 1703,
       "layJudgeCount": 12
     },
     {
@@ -227,9 +227,9 @@
       "shortName": "士林地院",
       "level": "district",
       "region": "north",
-      "total": 1276,
+      "total": 1278,
       "today": 0,
-      "trialCount": 590,
+      "trialCount": 591,
       "layJudgeCount": 7
     },
     {
@@ -249,7 +249,7 @@
       "shortName": "新竹地院",
       "level": "district",
       "region": "north",
-      "total": 1132,
+      "total": 1135,
       "today": 0,
       "trialCount": 530,
       "layJudgeCount": 1
@@ -260,9 +260,9 @@
       "shortName": "苗栗地院",
       "level": "district",
       "region": "central",
-      "total": 689,
-      "today": 2,
-      "trialCount": 334,
+      "total": 687,
+      "today": 0,
+      "trialCount": 332,
       "layJudgeCount": 2
     },
     {
@@ -271,9 +271,9 @@
       "shortName": "臺中地院",
       "level": "district",
       "region": "central",
-      "total": 2814,
+      "total": 2815,
       "today": 0,
-      "trialCount": 1232,
+      "trialCount": 1233,
       "layJudgeCount": 11
     },
     {
@@ -443,17 +443,16 @@
     }
   ],
   "countsByDate": {
-    "2026-12-08": 3518,
+    "2026-12-08": 3520,
     "2026-12-11": 1963,
-    "2026-12-18": 2113,
-    "2026-12-07": 2173,
-    "2026-12-14": 2387,
-    "2026-12-15": 3880,
-    "2026-12-17": 3472,
+    "2026-12-18": 2112,
+    "2026-12-07": 2172,
+    "2026-12-14": 2386,
+    "2026-12-15": 3881,
+    "2026-12-17": 3475,
     "2026-12-09": 3672,
-    "2026-12-10": 3188,
-    "2026-12-16": 3768,
-    "2026-12-05": 2
+    "2026-12-10": 3189,
+    "2026-12-16": 3769
   },
   "failedRequests": []
 }
