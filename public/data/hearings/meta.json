@@ -1,24 +1,24 @@
 {
-  "syncedAt": "2026-12-12T10:31:56.262Z",
+  "syncedAt": "2026-12-12T22:32:56.712Z",
   "dateRange": {
-    "start": "2026-12-12",
-    "end": "2026-12-25"
+    "start": "2026-12-13",
+    "end": "2026-12-26"
   },
-  "totalHearings": 29926,
-  "todayDate": "2026-12-12",
-  "todayCount": 1,
-  "trialCount": 11235,
+  "totalHearings": 29921,
+  "todayDate": "2026-12-13",
+  "todayCount": 0,
+  "trialCount": 11232,
   "layJudgeCount": 102,
   "filterStats": {
     "totalRaw": 38804,
-    "keptPublic": 29926,
-    "filteredTotal": 8866,
+    "keptPublic": 29921,
+    "filteredTotal": 8871,
     "byReason": {
       "juvenile": 4,
       "family": 3128,
-      "mediation": 4999,
+      "mediation": 5005,
       "non_public_procedure": 40,
-      "non_public_room": 176,
+      "non_public_room": 175,
       "sensitive_case": 519
     }
   },
@@ -95,7 +95,7 @@
       "shortName": "高雄高分院",
       "level": "high",
       "region": "south",
-      "total": 769,
+      "total": 768,
       "today": 0,
       "trialCount": 247,
       "layJudgeCount": 2
@@ -205,9 +205,9 @@
       "shortName": "臺北地院",
       "level": "district",
       "region": "north",
-      "total": 2925,
-      "today": 1,
-      "trialCount": 1716,
+      "total": 2919,
+      "today": 0,
+      "trialCount": 1712,
       "layJudgeCount": 13
     },
     {
@@ -238,7 +238,7 @@
       "shortName": "桃園地院",
       "level": "district",
       "region": "north",
-      "total": 2757,
+      "total": 2758,
       "today": 0,
       "trialCount": 894,
       "layJudgeCount": 18
@@ -271,7 +271,7 @@
       "shortName": "臺中地院",
       "level": "district",
       "region": "central",
-      "total": 2646,
+      "total": 2645,
       "today": 0,
       "trialCount": 1086,
       "layJudgeCount": 9
@@ -304,7 +304,7 @@
       "shortName": "雲林地院",
       "level": "district",
       "region": "central",
-      "total": 591,
+      "total": 592,
       "today": 0,
       "trialCount": 197,
       "layJudgeCount": 6
@@ -337,9 +337,9 @@
       "shortName": "高雄地院",
       "level": "district",
       "region": "south",
-      "total": 1512,
+      "total": 1513,
       "today": 0,
-      "trialCount": 400,
+      "trialCount": 401,
       "layJudgeCount": 1
     },
     {
@@ -443,16 +443,15 @@
     }
   ],
   "countsByDate": {
-    "2026-12-18": 2211,
-    "2026-12-23": 3990,
-    "2026-12-17": 3564,
-    "2026-12-14": 2468,
+    "2026-12-18": 2209,
+    "2026-12-23": 3986,
+    "2026-12-17": 3565,
+    "2026-12-14": 2467,
     "2026-12-15": 4018,
-    "2026-12-16": 3847,
+    "2026-12-16": 3846,
     "2026-12-21": 2406,
     "2026-12-22": 4087,
-    "2026-12-24": 3334,
-    "2026-12-12": 1
+    "2026-12-24": 3337
   },
   "failedRequests": []
 }
