@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-12T22:32:56.712Z",
+  "syncedAt": "2026-12-13T10:33:02.339Z",
   "dateRange": {
     "start": "2026-12-13",
     "end": "2026-12-26"
@@ -7,16 +7,16 @@
   "totalHearings": 29921,
   "todayDate": "2026-12-13",
   "todayCount": 0,
-  "trialCount": 11232,
+  "trialCount": 11229,
   "layJudgeCount": 102,
   "filterStats": {
-    "totalRaw": 38804,
+    "totalRaw": 38805,
     "keptPublic": 29921,
-    "filteredTotal": 8871,
+    "filteredTotal": 8872,
     "byReason": {
       "juvenile": 4,
       "family": 3128,
-      "mediation": 5005,
+      "mediation": 5006,
       "non_public_procedure": 40,
       "non_public_room": 175,
       "sensitive_case": 519
@@ -73,7 +73,7 @@
       "shortName": "臺中高分院",
       "level": "high",
       "region": "central",
-      "total": 1118,
+      "total": 1119,
       "today": 0,
       "trialCount": 386,
       "layJudgeCount": 6
@@ -205,7 +205,7 @@
       "shortName": "臺北地院",
       "level": "district",
       "region": "north",
-      "total": 2919,
+      "total": 2918,
       "today": 0,
       "trialCount": 1712,
       "layJudgeCount": 13
@@ -216,7 +216,7 @@
       "shortName": "新北地院",
       "level": "district",
       "region": "north",
-      "total": 3171,
+      "total": 3172,
       "today": 0,
       "trialCount": 1052,
       "layJudgeCount": 9
@@ -227,7 +227,7 @@
       "shortName": "士林地院",
       "level": "district",
       "region": "north",
-      "total": 1474,
+      "total": 1475,
       "today": 0,
       "trialCount": 624,
       "layJudgeCount": 7
@@ -238,7 +238,7 @@
       "shortName": "桃園地院",
       "level": "district",
       "region": "north",
-      "total": 2758,
+      "total": 2757,
       "today": 0,
       "trialCount": 894,
       "layJudgeCount": 18
@@ -293,7 +293,7 @@
       "shortName": "彰化地院",
       "level": "district",
       "region": "central",
-      "total": 1045,
+      "total": 1046,
       "today": 0,
       "trialCount": 494,
       "layJudgeCount": 5
@@ -304,9 +304,9 @@
       "shortName": "雲林地院",
       "level": "district",
       "region": "central",
-      "total": 592,
+      "total": 589,
       "today": 0,
-      "trialCount": 197,
+      "trialCount": 194,
       "layJudgeCount": 6
     },
     {
@@ -359,7 +359,7 @@
       "shortName": "屏東地院",
       "level": "district",
       "region": "south",
-      "total": 710,
+      "total": 711,
       "today": 0,
       "trialCount": 269,
       "layJudgeCount": 0
@@ -444,13 +444,13 @@
   ],
   "countsByDate": {
     "2026-12-18": 2209,
-    "2026-12-23": 3986,
+    "2026-12-23": 3985,
     "2026-12-17": 3565,
-    "2026-12-14": 2467,
-    "2026-12-15": 4018,
-    "2026-12-16": 3846,
+    "2026-12-14": 2470,
+    "2026-12-15": 4016,
+    "2026-12-16": 3845,
     "2026-12-21": 2406,
-    "2026-12-22": 4087,
+    "2026-12-22": 4088,
     "2026-12-24": 3337
   },
   "failedRequests": []
