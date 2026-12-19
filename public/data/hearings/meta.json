@@ -1,17 +1,17 @@
 {
-  "syncedAt": "2026-12-19T10:31:15.922Z",
+  "syncedAt": "2026-12-19T22:32:31.149Z",
   "dateRange": {
-    "start": "2026-12-19",
-    "end": "2027-01-01"
+    "start": "2026-12-20",
+    "end": "2027-01-02"
   },
-  "totalHearings": 28690,
-  "todayDate": "2026-12-19",
-  "todayCount": 3,
-  "trialCount": 9524,
+  "totalHearings": 28692,
+  "todayDate": "2026-12-20",
+  "todayCount": 0,
+  "trialCount": 9521,
   "layJudgeCount": 76,
   "filterStats": {
-    "totalRaw": 36358,
-    "keptPublic": 28690,
+    "totalRaw": 36360,
+    "keptPublic": 28692,
     "filteredTotal": 7647,
     "byReason": {
       "juvenile": 6,
@@ -206,7 +206,7 @@
       "level": "district",
       "region": "north",
       "total": 3103,
-      "today": 1,
+      "today": 0,
       "trialCount": 1603,
       "layJudgeCount": 6
     },
@@ -260,9 +260,9 @@
       "shortName": "苗栗地院",
       "level": "district",
       "region": "central",
-      "total": 727,
-      "today": 2,
-      "trialCount": 309,
+      "total": 725,
+      "today": 0,
+      "trialCount": 307,
       "layJudgeCount": 1
     },
     {
@@ -273,7 +273,7 @@
       "region": "central",
       "total": 2206,
       "today": 0,
-      "trialCount": 816,
+      "trialCount": 815,
       "layJudgeCount": 2
     },
     {
@@ -293,7 +293,7 @@
       "shortName": "彰化地院",
       "level": "district",
       "region": "central",
-      "total": 1149,
+      "total": 1154,
       "today": 0,
       "trialCount": 467,
       "layJudgeCount": 6
@@ -392,7 +392,7 @@
       "shortName": "宜蘭地院",
       "level": "district",
       "region": "east",
-      "total": 423,
+      "total": 422,
       "today": 0,
       "trialCount": 159,
       "layJudgeCount": 1
@@ -443,15 +443,14 @@
     }
   ],
   "countsByDate": {
-    "2026-12-23": 4091,
-    "2026-12-28": 2672,
+    "2026-12-23": 4090,
+    "2026-12-28": 2676,
     "2026-12-29": 4400,
     "2026-12-30": 4339,
-    "2026-12-31": 2846,
+    "2026-12-31": 2848,
     "2026-12-21": 2580,
     "2026-12-22": 4233,
-    "2026-12-24": 3526,
-    "2026-12-19": 3
+    "2026-12-24": 3526
   },
   "failedRequests": []
 }
