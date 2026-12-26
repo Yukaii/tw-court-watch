@@ -1,24 +1,24 @@
 {
-  "syncedAt": "2026-12-25T22:32:45.268Z",
+  "syncedAt": "2026-12-26T10:31:42.061Z",
   "dateRange": {
     "start": "2026-12-26",
     "end": "2027-01-08"
   },
-  "totalHearings": 28125,
+  "totalHearings": 28128,
   "todayDate": "2026-12-26",
   "todayCount": 0,
-  "trialCount": 9410,
+  "trialCount": 9412,
   "layJudgeCount": 87,
   "filterStats": {
-    "totalRaw": 36474,
-    "keptPublic": 28125,
-    "filteredTotal": 8340,
+    "totalRaw": 36479,
+    "keptPublic": 28128,
+    "filteredTotal": 8342,
     "byReason": {
       "juvenile": 7,
       "family": 2997,
-      "mediation": 4616,
+      "mediation": 4617,
       "non_public_procedure": 30,
-      "non_public_room": 162,
+      "non_public_room": 163,
       "sensitive_case": 528
     }
   },
@@ -216,9 +216,9 @@
       "shortName": "新北地院",
       "level": "district",
       "region": "north",
-      "total": 2958,
+      "total": 2960,
       "today": 0,
-      "trialCount": 852,
+      "trialCount": 854,
       "layJudgeCount": 6
     },
     {
@@ -260,7 +260,7 @@
       "shortName": "苗栗地院",
       "level": "district",
       "region": "central",
-      "total": 746,
+      "total": 747,
       "today": 0,
       "trialCount": 303,
       "layJudgeCount": 1
@@ -449,9 +449,9 @@
     "2027-01-05": 2977,
     "2027-01-08": 1910,
     "2026-12-30": 4606,
-    "2026-12-31": 3203,
+    "2026-12-31": 3204,
     "2027-01-07": 3196,
-    "2027-01-06": 3206
+    "2027-01-06": 3208
   },
   "failedRequests": []
 }
