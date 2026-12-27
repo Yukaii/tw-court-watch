@@ -1,25 +1,25 @@
 {
-  "syncedAt": "2026-12-27T10:31:20.957Z",
+  "syncedAt": "2026-12-27T22:32:16.376Z",
   "dateRange": {
-    "start": "2026-12-27",
-    "end": "2027-01-09"
+    "start": "2026-12-28",
+    "end": "2027-01-10"
   },
-  "totalHearings": 28136,
-  "todayDate": "2026-12-27",
-  "todayCount": 0,
-  "trialCount": 9412,
+  "totalHearings": 28142,
+  "todayDate": "2026-12-28",
+  "todayCount": 2833,
+  "trialCount": 9414,
   "layJudgeCount": 87,
   "filterStats": {
-    "totalRaw": 36491,
-    "keptPublic": 28136,
-    "filteredTotal": 8346,
+    "totalRaw": 36498,
+    "keptPublic": 28142,
+    "filteredTotal": 8347,
     "byReason": {
       "juvenile": 7,
-      "family": 2996,
-      "mediation": 4622,
+      "family": 2995,
+      "mediation": 4623,
       "non_public_procedure": 30,
       "non_public_room": 163,
-      "sensitive_case": 528
+      "sensitive_case": 529
     }
   },
   "courts": [
@@ -30,7 +30,7 @@
       "level": "supreme",
       "region": "north",
       "total": 6,
-      "today": 0,
+      "today": 1,
       "trialCount": 3,
       "layJudgeCount": 0
     },
@@ -63,7 +63,7 @@
       "level": "high",
       "region": "north",
       "total": 2664,
-      "today": 0,
+      "today": 140,
       "trialCount": 166,
       "layJudgeCount": 11
     },
@@ -74,7 +74,7 @@
       "level": "high",
       "region": "central",
       "total": 1041,
-      "today": 0,
+      "today": 42,
       "trialCount": 360,
       "layJudgeCount": 5
     },
@@ -85,7 +85,7 @@
       "level": "high",
       "region": "south",
       "total": 634,
-      "today": 0,
+      "today": 39,
       "trialCount": 200,
       "layJudgeCount": 3
     },
@@ -96,7 +96,7 @@
       "level": "high",
       "region": "south",
       "total": 699,
-      "today": 0,
+      "today": 30,
       "trialCount": 222,
       "layJudgeCount": 5
     },
@@ -107,7 +107,7 @@
       "level": "high",
       "region": "east",
       "total": 128,
-      "today": 0,
+      "today": 2,
       "trialCount": 3,
       "layJudgeCount": 2
     },
@@ -129,7 +129,7 @@
       "level": "admin_ip",
       "region": "north",
       "total": 173,
-      "today": 0,
+      "today": 9,
       "trialCount": 38,
       "layJudgeCount": 0
     },
@@ -140,7 +140,7 @@
       "level": "admin_ip",
       "region": "north",
       "total": 223,
-      "today": 0,
+      "today": 71,
       "trialCount": 76,
       "layJudgeCount": 0
     },
@@ -162,7 +162,7 @@
       "level": "admin_ip",
       "region": "central",
       "total": 144,
-      "today": 0,
+      "today": 56,
       "trialCount": 50,
       "layJudgeCount": 0
     },
@@ -173,7 +173,7 @@
       "level": "admin_ip",
       "region": "south",
       "total": 68,
-      "today": 0,
+      "today": 4,
       "trialCount": 11,
       "layJudgeCount": 0
     },
@@ -184,7 +184,7 @@
       "level": "admin_ip",
       "region": "south",
       "total": 93,
-      "today": 0,
+      "today": 9,
       "trialCount": 62,
       "layJudgeCount": 0
     },
@@ -195,7 +195,7 @@
       "level": "admin_ip",
       "region": "north",
       "total": 79,
-      "today": 0,
+      "today": 2,
       "trialCount": 22,
       "layJudgeCount": 0
     },
@@ -206,7 +206,7 @@
       "level": "district",
       "region": "north",
       "total": 2915,
-      "today": 0,
+      "today": 460,
       "trialCount": 1485,
       "layJudgeCount": 10
     },
@@ -217,8 +217,8 @@
       "level": "district",
       "region": "north",
       "total": 2960,
-      "today": 0,
-      "trialCount": 854,
+      "today": 391,
+      "trialCount": 853,
       "layJudgeCount": 6
     },
     {
@@ -227,9 +227,9 @@
       "shortName": "士林地院",
       "level": "district",
       "region": "north",
-      "total": 1130,
-      "today": 0,
-      "trialCount": 394,
+      "total": 1133,
+      "today": 131,
+      "trialCount": 395,
       "layJudgeCount": 1
     },
     {
@@ -238,8 +238,8 @@
       "shortName": "桃園地院",
       "level": "district",
       "region": "north",
-      "total": 2817,
-      "today": 0,
+      "total": 2819,
+      "today": 231,
       "trialCount": 850,
       "layJudgeCount": 3
     },
@@ -250,7 +250,7 @@
       "level": "district",
       "region": "north",
       "total": 1023,
-      "today": 0,
+      "today": 84,
       "trialCount": 452,
       "layJudgeCount": 0
     },
@@ -261,8 +261,8 @@
       "level": "district",
       "region": "central",
       "total": 751,
-      "today": 0,
-      "trialCount": 303,
+      "today": 56,
+      "trialCount": 304,
       "layJudgeCount": 1
     },
     {
@@ -272,7 +272,7 @@
       "level": "district",
       "region": "central",
       "total": 2193,
-      "today": 0,
+      "today": 185,
       "trialCount": 882,
       "layJudgeCount": 0
     },
@@ -283,7 +283,7 @@
       "level": "district",
       "region": "central",
       "total": 305,
-      "today": 0,
+      "today": 17,
       "trialCount": 88,
       "layJudgeCount": 1
     },
@@ -294,7 +294,7 @@
       "level": "district",
       "region": "central",
       "total": 1096,
-      "today": 0,
+      "today": 156,
       "trialCount": 440,
       "layJudgeCount": 6
     },
@@ -305,7 +305,7 @@
       "level": "district",
       "region": "central",
       "total": 597,
-      "today": 0,
+      "today": 56,
       "trialCount": 204,
       "layJudgeCount": 2
     },
@@ -315,9 +315,9 @@
       "shortName": "嘉義地院",
       "level": "district",
       "region": "south",
-      "total": 662,
-      "today": 0,
-      "trialCount": 250,
+      "total": 661,
+      "today": 109,
+      "trialCount": 249,
       "layJudgeCount": 14
     },
     {
@@ -326,9 +326,9 @@
       "shortName": "臺南地院",
       "level": "district",
       "region": "south",
-      "total": 1407,
-      "today": 0,
-      "trialCount": 751,
+      "total": 1409,
+      "today": 122,
+      "trialCount": 753,
       "layJudgeCount": 7
     },
     {
@@ -338,7 +338,7 @@
       "level": "district",
       "region": "south",
       "total": 1396,
-      "today": 0,
+      "today": 179,
       "trialCount": 293,
       "layJudgeCount": 3
     },
@@ -349,7 +349,7 @@
       "level": "district",
       "region": "south",
       "total": 817,
-      "today": 0,
+      "today": 66,
       "trialCount": 159,
       "layJudgeCount": 3
     },
@@ -360,7 +360,7 @@
       "level": "district",
       "region": "south",
       "total": 566,
-      "today": 0,
+      "today": 51,
       "trialCount": 176,
       "layJudgeCount": 1
     },
@@ -371,7 +371,7 @@
       "level": "district",
       "region": "east",
       "total": 152,
-      "today": 0,
+      "today": 9,
       "trialCount": 67,
       "layJudgeCount": 0
     },
@@ -382,7 +382,7 @@
       "level": "district",
       "region": "east",
       "total": 390,
-      "today": 0,
+      "today": 45,
       "trialCount": 114,
       "layJudgeCount": 0
     },
@@ -393,7 +393,7 @@
       "level": "district",
       "region": "east",
       "total": 368,
-      "today": 0,
+      "today": 37,
       "trialCount": 156,
       "layJudgeCount": 0
     },
@@ -404,7 +404,7 @@
       "level": "district",
       "region": "north",
       "total": 495,
-      "today": 0,
+      "today": 42,
       "trialCount": 235,
       "layJudgeCount": 1
     },
@@ -415,7 +415,7 @@
       "level": "district",
       "region": "islands",
       "total": 43,
-      "today": 0,
+      "today": 1,
       "trialCount": 11,
       "layJudgeCount": 2
     },
@@ -444,14 +444,14 @@
   ],
   "countsByDate": {
     "2026-12-28": 2833,
-    "2026-12-29": 4602,
+    "2026-12-29": 4604,
     "2027-01-04": 1592,
-    "2027-01-05": 2977,
+    "2027-01-05": 2975,
     "2027-01-08": 1911,
     "2026-12-30": 4606,
-    "2026-12-31": 3205,
-    "2027-01-07": 3202,
-    "2027-01-06": 3208
+    "2026-12-31": 3207,
+    "2027-01-07": 3203,
+    "2027-01-06": 3211
   },
   "failedRequests": []
 }
