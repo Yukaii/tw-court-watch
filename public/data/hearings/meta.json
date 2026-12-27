@@ -1,22 +1,22 @@
 {
-  "syncedAt": "2026-12-26T22:32:41.398Z",
+  "syncedAt": "2026-12-27T10:31:20.957Z",
   "dateRange": {
     "start": "2026-12-27",
     "end": "2027-01-09"
   },
-  "totalHearings": 28133,
+  "totalHearings": 28136,
   "todayDate": "2026-12-27",
   "todayCount": 0,
-  "trialCount": 9411,
+  "trialCount": 9412,
   "layJudgeCount": 87,
   "filterStats": {
-    "totalRaw": 36487,
-    "keptPublic": 28133,
-    "filteredTotal": 8345,
+    "totalRaw": 36491,
+    "keptPublic": 28136,
+    "filteredTotal": 8346,
     "byReason": {
       "juvenile": 7,
       "family": 2996,
-      "mediation": 4621,
+      "mediation": 4622,
       "non_public_procedure": 30,
       "non_public_room": 163,
       "sensitive_case": 528
@@ -95,9 +95,9 @@
       "shortName": "高雄高分院",
       "level": "high",
       "region": "south",
-      "total": 698,
+      "total": 699,
       "today": 0,
-      "trialCount": 221,
+      "trialCount": 222,
       "layJudgeCount": 5
     },
     {
@@ -238,9 +238,9 @@
       "shortName": "桃園地院",
       "level": "district",
       "region": "north",
-      "total": 2815,
+      "total": 2817,
       "today": 0,
-      "trialCount": 849,
+      "trialCount": 850,
       "layJudgeCount": 3
     },
     {
@@ -394,7 +394,7 @@
       "region": "east",
       "total": 368,
       "today": 0,
-      "trialCount": 157,
+      "trialCount": 156,
       "layJudgeCount": 0
     },
     {
@@ -444,13 +444,13 @@
   ],
   "countsByDate": {
     "2026-12-28": 2833,
-    "2026-12-29": 4603,
+    "2026-12-29": 4602,
     "2027-01-04": 1592,
     "2027-01-05": 2977,
-    "2027-01-08": 1910,
-    "2026-12-30": 4605,
-    "2026-12-31": 3204,
-    "2027-01-07": 3201,
+    "2027-01-08": 1911,
+    "2026-12-30": 4606,
+    "2026-12-31": 3205,
+    "2027-01-07": 3202,
     "2027-01-06": 3208
   },
   "failedRequests": []
