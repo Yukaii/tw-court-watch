@@ -1,25 +1,25 @@
 {
-  "syncedAt": "2026-12-31T22:32:16.752Z",
+  "syncedAt": "2027-01-01T10:31:44.688Z",
   "dateRange": {
     "start": "2027-01-01",
     "end": "2027-01-14"
   },
-  "totalHearings": 26248,
+  "totalHearings": 26260,
   "todayDate": "2027-01-01",
   "todayCount": 0,
-  "trialCount": 10229,
+  "trialCount": 10230,
   "layJudgeCount": 95,
   "filterStats": {
-    "totalRaw": 35124,
-    "keptPublic": 26248,
-    "filteredTotal": 8872,
+    "totalRaw": 35139,
+    "keptPublic": 26260,
+    "filteredTotal": 8875,
     "byReason": {
       "juvenile": 7,
-      "family": 3177,
-      "mediation": 4972,
+      "family": 3175,
+      "mediation": 4976,
       "non_public_procedure": 40,
       "non_public_room": 183,
-      "sensitive_case": 493
+      "sensitive_case": 494
     }
   },
   "courts": [
@@ -62,7 +62,7 @@
       "shortName": "臺灣高院",
       "level": "high",
       "region": "north",
-      "total": 2328,
+      "total": 2329,
       "today": 0,
       "trialCount": 172,
       "layJudgeCount": 11
@@ -84,7 +84,7 @@
       "shortName": "臺南高分院",
       "level": "high",
       "region": "south",
-      "total": 537,
+      "total": 541,
       "today": 0,
       "trialCount": 198,
       "layJudgeCount": 3
@@ -205,7 +205,7 @@
       "shortName": "臺北地院",
       "level": "district",
       "region": "north",
-      "total": 2380,
+      "total": 2382,
       "today": 0,
       "trialCount": 1389,
       "layJudgeCount": 13
@@ -216,7 +216,7 @@
       "shortName": "新北地院",
       "level": "district",
       "region": "north",
-      "total": 2854,
+      "total": 2856,
       "today": 0,
       "trialCount": 1043,
       "layJudgeCount": 13
@@ -326,9 +326,9 @@
       "shortName": "臺南地院",
       "level": "district",
       "region": "south",
-      "total": 1257,
+      "total": 1258,
       "today": 0,
-      "trialCount": 780,
+      "trialCount": 781,
       "layJudgeCount": 3
     },
     {
@@ -392,7 +392,7 @@
       "shortName": "宜蘭地院",
       "level": "district",
       "region": "east",
-      "total": 347,
+      "total": 349,
       "today": 0,
       "trialCount": 184,
       "layJudgeCount": 0
@@ -444,14 +444,14 @@
   ],
   "countsByDate": {
     "2027-01-04": 1685,
-    "2027-01-05": 3023,
+    "2027-01-05": 3024,
     "2027-01-08": 1972,
-    "2027-01-12": 3732,
+    "2027-01-12": 3736,
     "2027-01-07": 3304,
-    "2027-01-06": 3288,
-    "2027-01-11": 2239,
-    "2027-01-13": 3773,
-    "2027-01-14": 3232
+    "2027-01-06": 3289,
+    "2027-01-11": 2240,
+    "2027-01-13": 3776,
+    "2027-01-14": 3234
   },
   "failedRequests": []
 }
