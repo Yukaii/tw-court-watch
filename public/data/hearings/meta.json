@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2027-01-01T22:32:20.408Z",
+  "syncedAt": "2027-01-02T10:31:31.554Z",
   "dateRange": {
     "start": "2027-01-02",
     "end": "2027-01-15"
@@ -7,16 +7,16 @@
   "totalHearings": 28032,
   "todayDate": "2027-01-02",
   "todayCount": 0,
-  "trialCount": 10815,
+  "trialCount": 10814,
   "layJudgeCount": 101,
   "filterStats": {
-    "totalRaw": 37627,
+    "totalRaw": 37630,
     "keptPublic": 28032,
-    "filteredTotal": 9591,
+    "filteredTotal": 9594,
     "byReason": {
       "juvenile": 7,
       "family": 3513,
-      "mediation": 5310,
+      "mediation": 5313,
       "non_public_procedure": 46,
       "non_public_room": 188,
       "sensitive_case": 527
@@ -227,7 +227,7 @@
       "shortName": "士林地院",
       "level": "district",
       "region": "north",
-      "total": 1062,
+      "total": 1063,
       "today": 0,
       "trialCount": 489,
       "layJudgeCount": 7
@@ -392,9 +392,9 @@
       "shortName": "宜蘭地院",
       "level": "district",
       "region": "east",
-      "total": 356,
+      "total": 355,
       "today": 0,
-      "trialCount": 185,
+      "trialCount": 184,
       "layJudgeCount": 0
     },
     {
@@ -444,14 +444,14 @@
   ],
   "countsByDate": {
     "2027-01-04": 1686,
-    "2027-01-05": 3024,
-    "2027-01-08": 1972,
+    "2027-01-05": 3023,
+    "2027-01-08": 1971,
     "2027-01-12": 3736,
     "2027-01-07": 3303,
     "2027-01-06": 3289,
-    "2027-01-11": 2241,
+    "2027-01-11": 2242,
     "2027-01-13": 3776,
-    "2027-01-14": 3235,
+    "2027-01-14": 3236,
     "2027-01-15": 1770
   },
   "failedRequests": []
